@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link href="../../img/favicon-16x16.png" rel="icon" type="image/png">
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.js"></script>
+<link href="../../site_libs/quarto-contrib/quarto-timer-1.0.0/timer.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
+
+  <meta name="author" content="苅谷千尋">
+  <meta name="dcterms.date" content="2026-12-16">
+  <title>CHIHIRO KARIYA – 政治学概論II《2026》</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+      margin-bottom: 0em;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-44638ad327a27325e33562c2c4e08d31.css">
+  <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-pointer/pointer.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/multimodal/multimodal.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/verticator/verticator.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/reveal-chat-bubbles/chat-bubbles.css" rel="stylesheet">
+  <link href="../../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+  <link href="../../site_libs/deckroadmap-0.1.5/roadmap.css" rel="stylesheet">
+  <script src="../../site_libs/deckroadmap-0.1.5/roadmap.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" data-background-image="img/politics2.png" data-background-position="95% 90%" data-background-size="15%" data-roadmap="none" class="quarto-title-block center">
+  <h1 class="title">政治学概論II《2026》</h1>
+  <p class="subtitle">国際政治学（1）：グローバルイシュー①難民問題</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+苅谷千尋 <a href="https://orcid.org/0009-0008-3085-947X" class="quarto-title-author-orcid" aria-label="ORCID profile for 苅谷千尋"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a>
+</div>
+<div class="quarto-title-author-email">
+<a href="mailto:kariyach@staff.kanazawa-u.ac.jp">kariyach@staff.kanazawa-u.ac.jp</a>
+</div>
+        <p class="quarto-title-affiliation">
+            金沢大学
+          </p>
+    </div>
+</div>
+
+  <p class="date">December 16, 2026</p>
+</section><section id="TOC">
+<nav role="doc-toc" aria-labelledby="toc-title">
+<h2 id="toc-title">目次</h2>
+<ul>
+<li><a href="#/keywords" id="/toc-keywords">Keywords</a></li>
+<li><a href="#/授業の感想" id="/toc-授業の感想">Ⅰ. 授業の感想</a></li>
+<li><a href="#/初回アンケート集計結果" id="/toc-初回アンケート集計結果">Ⅱ. 初回アンケート集計結果</a></li>
+<li><a href="#/グローバルイシューとグローバルガバナンス論" id="/toc-グローバルイシューとグローバルガバナンス論">Ⅲ. グローバル・イシューとグローバル・ガバナンス論</a></li>
+<li><a href="#/グローバルイシュー①難民問題" id="/toc-グローバルイシュー①難民問題">Ⅳ. グローバル・イシュー①：難民問題</a></li>
+<li><a href="#/次回の授業と宿題" id="/toc-次回の授業と宿題">Ⅴ. 次回の授業と宿題</a></li>
+<li><a href="#/references" id="/toc-references">References</a></li>
+</ul>
+</nav>
+</section>
+<section id="keywords" class="title-slide slide level1 center" data-transition="slide" data-transition-speed="slow" data-roadmap="Keywords">
+<h1>Keywords</h1>
+<div class="cell">
+<div class="cell-output-display">
+<div id="roadmap-config" data-sections="Keywords|授業の感想|アンケート集計結果|グローバル・ガバナンス|難民問題|宿題" data-style="progress" data-inherit-tags="true" style="display:none;--deckroadmap-font-size:16px;--deckroadmap-bottom:16px;--deckroadmap-active-bg-color:#C62828;--deckroadmap-done-bg-color:;--deckroadmap-todo-bg-color:;--deckroadmap-active-color:;--deckroadmap-done-color:;--deckroadmap-todo-color:;"></div>
+</div>
+</div>
+<ul>
+<li>グローバル・イシュー</li>
+<li>グローバル・ガバナンス</li>
+<li>主権国家</li>
+<li>国民国家</li>
+<li>国際条約</li>
+</ul>
+</section>
+
+<section>
+<section id="授業の感想" class="title-slide slide level1 center" data-transition="slide" data-transition-speed="slow" data-roadmap="授業の感想">
+<h1>Ⅰ. 授業の感想</h1>
+
+</section>
+<section id="授業の感想-1" class="slide level2" data-transition="slide" data-transition-speed="slow">
+<h2>授業の感想</h2>
+<h3 id="自分の思い込みを見直す批判的思考">自分の思い込みを見直す批判的思考</h3>
+<blockquote>
+<p>出羽守と尾張守という海外を美化し、日本を卑下することは、<strong>日本人の控えめな性格も関係するのではないか</strong>と思った。また、トー横という言葉は知っていたが、どんなものかは知らなかった。取材された方は中国のも似たようなものがあることに驚いていたが、<strong>私は逆に勝手に日本には貧困などの理由で苦しんでいる子どもは少ないと思っていたので、考えを改めなおすことができた</strong>。今回の授業を通して、自分自身で考える批判的思考が大切だと学んだ（佐藤さん）。</p>
+</blockquote>
+<h3 id="意見交流可能な集団形成が切れ端を生まない">意見交流可能な集団形成が切れ端を生まない</h3>
+<blockquote>
+<p>日本と中国のどちらのトー横でも、振る舞いや服装などが似ているということは、それぞれの場所において<strong>不満や社会不安に対する同じような意見をもった人が集まり心を通わせることのできる特別な空間とした共通認識があるのではないか</strong>と考えた。そのため、トー横のような過激な集団ではないが、<strong>私たちのような若者が気軽に意見を通わせてよりよい社会を目指せるような集団を形成させることが、社会の「切れ端」を生ませないという点において大切</strong>であると考える（永美さん）。</p>
+</blockquote>
+</section>
+<section id="授業の感想-2" class="slide level2">
+<h2>授業の感想</h2>
+<h3 id="学歴競争社会とトー横界隈発生の関係は">学歴競争社会とトー横界隈発生の関係は？</h3>
+<blockquote>
+<p>今回の授業では比較政治学や国際政治学の概観を学習した。また、中国でも「トー横」界隈のようなものができているという話が、直接政治学との関係は薄いがとても印象的だった。その背景として、競争の激しい中国社会から逸脱してしまったことが挙げられていたが、<strong>中国が学歴社会であることがこの現象の一因なのではないか</strong>と思った。<strong>受験で成功したか失敗したかで人生が左右されるという価値観や厳しい学歴社会は、子どもたちに対して与えるプレッシャーもかなり大きい</strong>と思う。受験はその学校に入る人を選別するために行っているが、受験に失敗した人の一部はその後も今回のトー横問題のように深刻な問題を抱えてしまう可能性がある。この中国のトー横問題から、制度の良い部分と課題の部分を分析することが大切であるということを学んだ（尾添さん）。</p>
+</blockquote>
+<ul>
+<li>Cf. 金沢大学附属高校の日本史の先生の認識
+<ul>
+<li>高校における正答主義は深く内在化</li>
+<li>ある歴史事象について「先生はどう捉え直そうとしているか、どう捉え直すと答えることが正しいか」という思考する傾向にあり（そうであっても、当たり前と思われている歴史事象は捉え直すべき、繰り返し説く意味はあると続く）</li>
+</ul></li>
+</ul>
+</section>
+<section id="授業の感想-3" class="slide level2">
+<h2>授業の感想</h2>
+<h3 id="認知負荷を抑える思想のブーム">認知負荷を抑える思想のブーム</h3>
+<blockquote>
+<p>櫻井よしこさんなど実際に私もSNSの中でとても賛美されているのを見たことがあり、<strong>多くの人はこういった愛国的な考えを持っているのだなと思ったと同時に革新派がどちらかというと少数派</strong>でナンセンスな派閥として位置づけられているのだなと軽くレッテルを張ってしまっていたが、現在の国際情勢も影響しており保守的な考えの方が認知負荷を抑えられるからこういった投稿が賛美されがちなのだろうなと考察した。やはり、<strong>どちら側の意見も客観的かつ批判的に見ることが基本にしてとても難しい鉄則</strong>なのだと感じた（新谷さん）。</p>
+</blockquote>
+<h3 id="国は本当に私たちか">「国」は本当に私たちか</h3>
+<blockquote>
+<p>「国という言葉から考える」の部分について、確かに「国の判断」とか「国が指定した」というワードをよく聞くが、そういった場面で用いられる国という言葉は大抵政府のことを指していると思った。また、前回の日本の教育における軍国主義の名残や政府の都合のいい存在として教育されているといった論調と合わせると、<strong>この言葉選びもまた判断や決定への疑問が政治を行う者に向きにくくなる原因の一つとして見ることができ、面白い着眼点</strong>だと思った（福田さん）。</p>
+</blockquote>
+</section>
+<section id="授業の感想-4" class="slide level2">
+<h2>授業の感想</h2>
+<h3 id="他国の国内政治について">他国の国内政治について</h3>
+<blockquote>
+<p>他国との政治を比較することで日本で起きていることがこの国のことだけなのか、そうではないのか確かめていることが興味深かった。私は日本と他の国と比べて学力や読解力にどれくらい差があるのか調査しているものをよく見かけるが、それも比較の一種なのかなと思った。<strong>日本で起こっていることが他の国でも起こっているかどうか知ることはなぜ重要なのか</strong>気になった。（澤田さん）。</p>
+</blockquote>
+</section></section>
+<section>
+<section id="初回アンケート集計結果" class="title-slide slide level1 center" data-transition="slide" data-transition-speed="slow" data-roadmap="アンケート集計結果">
+<h1>Ⅱ. 初回アンケート集計結果</h1>
+
+</section>
+<section id="アンケート回答率" class="slide level2" data-transition="slide" data-transition-speed="slow">
+<h2>アンケート回答率</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-1-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"></section>
+<section id="q.-希望の校種希望の専門教科" class="slide level2">
+<h2>Q. 希望の校種；希望の専門教科</h2>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-2-1.png" class="quarto-figure quarto-figure-center" width="960"></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-3-1.png" class="quarto-figure quarto-figure-center" width="960"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="q.-受講理由" class="slide level2">
+<h2>Q. 受講理由</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-4-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"></section>
+<section id="q9-1" class="slide level2">
+<h2>Q9-1</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-6-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"><ul>
+<li>紙の新聞を読む人はほとんどいない（「絶滅危惧種」？すでに「絶滅」？）</li>
+</ul>
+</section>
+<section id="q9-2" class="slide level2">
+<h2>Q9-2</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-7-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"><ul>
+<li>新聞社のウェブサイトを見ている人は相対的に多い</li>
+</ul>
+</section>
+<section id="q9-3" class="slide level2">
+<h2>Q9-3</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-8-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"><ul>
+<li>ポータルサイトを通じてニュースを見ている人が多い
+<ul>
+<li>アルゴリズムやこたつ記事に注意</li>
+</ul></li>
+</ul>
+</section>
+<section id="q9-4" class="slide level2">
+<h2>Q9-4</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-9-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"><ul>
+<li>大きくばらつく</li>
+</ul>
+</section>
+<section id="q9-5" class="slide level2">
+<h2>Q9-5</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-10-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"><ul>
+<li>動画サイトからニュースを見ているものが最多</li>
+</ul>
+</section>
+<section id="q9-6" class="slide level2">
+<h2>Q9-6</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-11-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"><ul>
+<li>報道番組を見る層の二極化？</li>
+</ul>
+</section>
+<section id="q9-7" class="slide level2">
+<h2>Q9-7</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-12-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"></section></section>
+<section>
+<section id="グローバルイシューとグローバルガバナンス論" class="title-slide slide level1 center" data-transition="slide" data-transition-speed="slow" data-roadmap="グローバル・ガバナンス">
+<h1>Ⅲ. グローバル・イシューとグローバル・ガバナンス論</h1>
+
+</section>
+<section id="公共東京書籍-国際社会のルールと仕組み" class="slide level2" data-transition="slide" data-transition-speed="slow">
+<h2>『公共』（東京書籍） &gt; 国際社会のルールと仕組み</h2>
+<ul>
+<li>漁業資源の国際的な管理をどのように進めるべきか？
+<ul>
+<li>視点1. 漁業規制の「公平なルール」とはどのようなものか？</li>
+<li>視点2. 各国漁業者の「自発的な協力」をもたらす方策は何か？</li>
+</ul></li>
+</ul>
+<blockquote>
+<p>資源の管理・維持の困難は、海という「共有地」で生じる社会ジレンマである。つまり、自国にとっては資源管理に協力しない（乱獲する）ことが利益を最大化する。しかし、どの国もそうすれば、将来的に漁業資源が枯渇してみんなが困ることになるかもしれない。 社会ジレンマの解決策の一つは、政府がルールを定めることである。しかし、国際社会では、国内で政府がもつような強制力は行使しにくい。漁業者が自発的に協力したくなるようなインセンティブをあたえるしくみをつくり、各国に導入をうながすことが重要となる（<span class="citation" data-cites="MamiyaYs_etal:2022text">間宮 （<a href="#/references-1" role="doc-biblioref" onclick="">2022</a>）</span>, 159）。</p>
+</blockquote>
+<blockquote>
+<p>国際的な課題解決に向けた国家間の協働のために一国内の問題であれば，政府が法や政策によって強制力のある方策を実行できる。これに対して、国際社会では，特定の国や機関が他国に不利益をともなうルールを強制することがなかなか難しい。有効な手段がない場合は，自国だけがルールを破ることが国益とみなされかねない場面もある。国家間の協働のためには、各国が自国の国益を追求していることを前提に、理想をかかげるだけでなく、利益と負担を考慮した交渉が重要になる（<span class="citation" data-cites="MamiyaYs_etal:2022text">間宮 （<a href="#/references-1" role="doc-biblioref" onclick="">2022</a>）</span>, 159）。</p>
+</blockquote>
+</section>
+<section id="水産資源の管理" class="slide level2">
+<h2>水産資源の管理</h2>
+<h3 id="クロマグロ-２５増枠決定太平洋漁獲-大型国内配分焦点に">クロマグロ　２５％増枠決定…太平洋漁獲　大型、国内配分焦点に</h3>
+<blockquote>
+<p>太平洋クロマグロの資源管理を話し合う中西部太平洋まぐろ類委員会（ＷＣＰＦＣ）は５日、日本の大型魚の漁獲枠を２０２７年以降、２５％増やすことを採択して閉幕した。水産庁が発表した。漁獲枠についての国際交渉が決着し、今後は国内の漁獲枠配分が本格化する。</p>
+</blockquote>
+<blockquote>
+<p>クロマグロは、資源量が回復している。１０年には１・２万トンまで落ち込んだが、網にかかったクロマグロを海に戻すといった取り組みが功を奏し、２２年には過去最高の１４・４万トンとなった。</p>
+</blockquote>
+<blockquote>
+<p>７月に長崎市で開かれた国際会議では、太平洋の東西の漁獲枠に関する議論が行われたが、終盤でメキシコが反対に回って、合意できなかった。</p>
+</blockquote>
+<blockquote>
+<p>　８月には再交渉が行われ、日本が主要漁場とする中西部の海域では大型魚の漁獲枠を２５％増やす日本側の要求通りに合意した。ただ、その後も韓国、台湾との間で行われた漁獲枠の配分交渉は難航し、合意にこぎつけたのは、年次会合直前の１１月２０日だった。</p>
+</blockquote>
+<div style="font-size: 0.55em;">
+<ul>
+<li>出典：『読売新聞』デジタル版、2026年12月6日（<a href="https://www.yomiuri.co.jp/economy/20261205-GYT1T00358/">リンク</a>）</li>
+</ul>
+</div>
+</section>
+<section id="グローバルガバナンス論" class="slide level2">
+<h2>グローバル・ガバナンス論</h2>
+<ul>
+<li>政治学では、国境を越える問題をグローバル・イシューと捉え、その解決に向けた国際社会の協力やルール形成のあり方をグローバル・ガバナンス論として考察する
+<ul>
+<li>世界政府による統治を意味するものではなく、世界政府の設立を前提とするものでもない</li>
+</ul></li>
+</ul>
+<h3 id="グローバルガバナンスの定義">グローバル・ガバナンスの定義</h3>
+<ul>
+<li>「越境する問題群の制御」（<span class="citation" data-cites="EndoK_ed:2008preface1">遠藤 （<a href="#/references-1" role="doc-biblioref" onclick="">2008</a>）</span>）</li>
+</ul>
+<h3 id="越境する問題群">越境する問題群</h3>
+<ul>
+<li>国境を越えて影響が及び、単独の主権国家では十分に制御できない問題群
+<ul>
+<li>例：戦争；難民問題；環境問題；公衆衛生問題；金融危機；水産資源の管理</li>
+</ul></li>
+<li>各国政府が国内政策によって対処できる部分もあるが、その効果は国境を越えるため、国家単独の対応には限界がある
+<ul>
+<li>問題の発生原因（例：Covid-19）や責任の所在、解決策の費用負担などについて、関係国間で認識や利害が異なる</li>
+</ul></li>
+</ul>
+</section>
+<section id="グローバルガバナンス論-国家" class="slide level2">
+<h2>グローバル・ガバナンス論 &gt; 国家</h2>
+<h3 id="国家">国家</h3>
+<ul>
+<li>主権国家：一定の領域内において最高の統治権をもち、対外的に独立した国家
+<ul>
+<li>内政の自律：国内において他の権力に従属しない</li>
+<li>外政の自律：他国の支配を受けず、独立した主体として対外関係を形成</li>
+</ul></li>
+<li>国民国家：政治的共同体を「国民」という共通の帰属意識によって結びつけた国家</li>
+</ul>
+</section>
+<section id="グローバルガバナンス論-グローバルガバナンスの難しさ" class="slide level2">
+<h2>グローバル・ガバナンス論 &gt; グローバル・ガバナンスの難しさ</h2>
+<h3 id="グローバルガバナンスの難しさ">グローバル・ガバナンスの難しさ</h3>
+<ol type="1">
+<li>主権国家体制と強制力の限界（<strong>内政不干渉</strong>原則）</li>
+<li>国家間の利害調整の難しさ</li>
+<li>因果関係の複雑さと時間的な問題</li>
+</ol>
+<ul>
+<li>原因を生み出す国と被害を受ける国の不一致</li>
+</ul>
+<ol start="4" type="1">
+<li>市場経済と国境を越える経済活動の制御の難しさ</li>
+<li>国民世論と国内政治の制約</li>
+</ol>
+<ul>
+<li>国民的理解を得る難しさ（税金を国外で使うことに納得しがたい）</li>
+<li>政府の問題解決能力に対する国民の過剰な期待（国際問題の構造的な難しさ（1〜5）に対する理解不足）</li>
+</ul>
+</section>
+<section id="グローバルガバナンス論-1" class="slide level2">
+<h2>グローバル・ガバナンス論</h2>
+<blockquote>
+<p>こうして国家や市場の失敗ないし機能不全の先に、グローバル・ガバナンスの世界は拡がっている。しかし、越境する問題群を誰がどのように制御するのかは必ずしも定かではない。少しでもその世界をのぞきこむと、問題ごとに異なる実に多様な主体が、これも実にさまざまな形で関与しているのがわかるだろう。そこでは問題の制御にある程度成功している場合もあれば、そうでない場合もある。力のある主体がある解を押しつける事例もあれば、同床異夢のなかで多くの主体が協力している事例、はたまたデザインのないまま自然発生的に秩序を形づくっている事例など、現象は多岐にわたる（<span class="citation" data-cites="EndoK_ed:2008preface1">遠藤 （<a href="#/references-1" role="doc-biblioref" onclick="">2008</a>）</span>, i-ii）</p>
+</blockquote>
+<ul>
+<li>問題ごとに異なる実に多様な主体がさまざまな形で関与</li>
+<li>主権国家体制、国際共同体、世界市⺠主義の関与の度合いは、イシューの性格によって異なる</li>
+</ul>
+<div class="callout callout-note callout-style-simple">
+<div class="callout-body">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-content">
+<p>主権国家体制、国際共同体、世界市⺠主義については､後日（対面授業時）に説明します</p>
+</div>
+</div>
+</div>
+</section>
+<section id="グローバルガバナンスのキープレイヤーとしての大国" class="slide level2">
+<h2>グローバル・ガバナンスのキープレイヤーとしての大国</h2>
+<ul>
+<li>大国：国際秩序の形成や維持に大きな影響力を持つ国家
+<ul>
+<li>既存の国際秩序を維持しようとする大国（現状維持勢力）</li>
+<li>既存の国際秩序の変更を目指す大国（現状変更勢力）</li>
+</ul></li>
+</ul>
+</section>
+<section id="グローバルガバナンスのキープレイヤーとしての大国-1" class="slide level2">
+<h2>グローバル・ガバナンスのキープレイヤーとしての大国</h2>
+<h3 id="大国にとって放置できないイシュー">1. 大国にとって放置できないイシュー</h3>
+<ul>
+<li>自国の国益を実現する機会となるイシュー
+<ul>
+<li>例：生成AIの国際ルール形成：自国に有利な国際ルールを形成する機会</li>
+</ul></li>
+<li>自国の国益を損なうおそれのあるイシュー
+<ul>
+<li>例：金融危機：自国経済や国際経済秩序への悪影響を防ぐ必要</li>
+</ul></li>
+<li>既存の国際的な枠組み（国際機構や国際条約）がある場合
+<ul>
+<li>大国の利害と一致する場合、既存の枠組みを利用して問題解決を図る
+<ul>
+<li>例：NPT（核兵器不拡散条約）やIAEAを通じた核不拡散の取り組み</li>
+</ul></li>
+</ul></li>
+</ul>
+<h3 id="大国にとって優先順位の低いイシュー">2. 大国にとって優先順位の低いイシュー</h3>
+<ul>
+<li>自国の国益や安全保障に直接関係しない問題は、対応が後回しにされやすい
+<ul>
+<li>例：自国の利害に直結しない地域での難民問題</li>
+</ul></li>
+<li>国際世論や国内世論の高まりによって、対応を迫られることもある</li>
+</ul>
+</section>
+<section id="sdgsで考えるグローバルイシュー" class="slide level2">
+<h2>SDGsで考えるグローバル・イシュー</h2>
+<ul>
+<li>SDG Tracker：<a href="https://sdg-tracker.org">https://sdg-tracker.org</a></li>
+</ul>
+<blockquote>
+<p>Our SDG Tracker presents data across all available indicators from the Our World in Data database, using official statistics from the UN and other international organizations. This free, open-access information tracks global progress towards the SDGs and allows people worldwide to hold their governments accountable for achieving the agreed goals(当サイトの「SDGトラッカー」は、国連やその他の国際機関の公式統計データに基づき、「Our World in Data」データベースのすべての利用可能な指標に関するデータを掲載しています。この無料で自由に利用できる情報は、SDGsに向けた世界的な進捗状況を追跡するものであり、世界中の人々が、合意された目標の達成に向けて自国の政府に説明責任を求めることを可能にします。).</p>
+</blockquote>
+<blockquote>
+<p>Data is available for many indicators, but there are still gaps. We hope this collaborative approach allows us to support the UN in developing the most complete and up-to-date sources for tracking global progress（&gt; 多くの指標についてデータは入手可能ですが、依然としてデータに不足している部分があります。この協働的な取り組みを通じて、世界的な進捗状況を追跡するための、最も網羅的で最新のデータ源を国連が整備できるよう支援できればと願っています。）.</p>
+</blockquote>
+</section></section>
+<section>
+<section id="グローバルイシュー①難民問題" class="title-slide slide level1 center" data-transition="slide" data-transition-speed="slow" data-roadmap="難民問題">
+<h1>Ⅳ. グローバル・イシュー①：難民問題</h1>
+
+</section>
+<section id="リーディングアサインメント川久保文紀グローバル時代の人の移動" class="slide level2" data-transition="slide" data-transition-speed="slow">
+<h2>リーディングアサインメント：川久保文紀「グローバル時代の人の移動」</h2>
+<h3 id="サンドロメッサードラの逃走の権利-160p">サンドロ・メッサードラの逃走の権利 160p</h3>
+<blockquote>
+<p>移民を弱い主体としてではなく、他の集団との連帯によってみずからの主体性・自立性を高める存在として捉えていることや移民を移民たちとすることで政治・社会運動としてのシティズンシップを位置付けているから。「市民になりたっがている」のではなく、すでに市民として行動している」という認識に立っているという点で面白いと思った（市元さん）。</p>
+</blockquote>
+<h3 id="いったい誰が難民であるかについて一致点を見いだせず157">いったい誰が難民であるかについて一致点を見いだせず（157）…</h3>
+<blockquote>
+<p>「難民」というけれど、誰もが同じ人間であり、基準を設けて難民であるかどうかを判断するのは困難なことであると確かに感じた。難民キャンプにいれば、そうかもしれないとすぐに分かるが、都市部にいれば判断はつかない。また、移民としてやってきた人が、安定せずに難民となる状況も納得できた。グローバル化する社会の中では、人の移動は常態化しているという認識を知り、面白かった（大原さん）。</p>
+</blockquote>
+</section>
+<section id="リーディングアサインメント川久保文紀グローバル時代の人の移動-1" class="slide level2">
+<h2>リーディングアサインメント：川久保文紀「グローバル時代の人の移動」</h2>
+<h3 id="ページから-163-ページにかけて">162 ページから 163 ページにかけて…</h3>
+<blockquote>
+<p>移民や難民をどうしていくかというよりもなぜ移民や難民が多くいるのかということを考えることが重要だと思ったため、著者の言っていることがその通りだと感じた。難民の受け入れが問題になっているニュースを見ることがあるが、受け入れをどうするかよりも、難民がでないように難民が出る原因を解明し、解決することの方が重要だと考えた。移民についても移動する権利はあると思うが、移動しなくてもよいような環境を作ることも大事なのではないかと思った（澤田さん）。</p>
+</blockquote>
+<h3 id="移民と難民の境界線は明確に定まっているわけではなく">移民と難民の境界線は明確に定まっているわけではなく…</h3>
+<blockquote>
+<p>これまで移民は自分の意思で国を出る人、難民は迫害から逃げる人と単純に区別して理解していた。しかし本文では、難民が経済的な豊かさを求めて越境することも、合法的に入国した移民が困窮の末に難民化することもあると述べられている。両者の区別が当事者の事情ではなく、国家や政治の都合で引かれているという指摘に驚いた。ニュースで使われる「移民」「難民」という言葉そのものを疑う視点が必要だと感じた（松田さん）。</p>
+</blockquote>
+</section>
+<section id="難民問題とグローバルガバナンス" class="slide level2">
+<h2>難民問題とグローバル・ガバナンス</h2>
+<ul>
+<li>近現代の国際社会の基本単位：主権国家</li>
+<li>国民の政治的・社会的な権利を保障する主要な枠組み：国民国家</li>
+<li>難民問題は、こうした<span class="hl-y">主権国家、国民国家の枠組みからこぼれ落ちる</span>人々の問題</li>
+</ul>
+<h3 id="難民問題を解決する担い手は誰か">難民問題を解決する担い手は誰か</h3>
+<ul>
+<li>難民：武力紛争や政治的迫害などによって、祖国を追われた人々
+<ul>
+<li>迫害や紛争によって、自力で安全を確保することが困難な状況にあり</li>
+</ul></li>
+<li>⇒ 難民保護は、国境を越えた国際的な協力を必要とする問題
+<ul>
+<li>人道的見地から難民を受け入れる国と、その経済的・社会的な負担</li>
+<li>国連難民高等弁務官事務所（UNHCR）などによる国際的な保護・支援と、その活動の限界</li>
+</ul></li>
+</ul>
+<h3 id="国際社会の対応を考える">国際社会の対応を考える</h3>
+<ul>
+<li>難民を受け入れる責任は、どの国が担うべきなのか</li>
+<li>難民問題に直接関係しない国は、どこまで関与すべきなのか。大国の責任は？</li>
+</ul>
+</section>
+<section id="難民数の推移予防行動に焦点を合わせたunhcrの取り組み" class="slide level2">
+<h2>難民数の推移：「予防行動」に焦点を合わせたUNHCRの取り組み</h2>
+
+<img data-src="slide_politics2_w2_files/figure-revealjs/unnamed-chunk-13-1.png" class="quarto-figure quarto-figure-center r-stretch" width="960"><div style="font-size: 0.55em;">
+<ul>
+<li>出所：UNCHR, <a href="https://www.unhcr.org/refugee-statistics/download">Refugee Data Finder</a></li>
+</ul>
+</div>
+</section>
+<section id="ロヒンギャ危機" class="slide level2">
+<h2>ロヒンギャ危機</h2>
+<h3 id="ロヒンギャ危機-1">ロヒンギャ危機</h3>
+<ul>
+<li>ロヒンギャ：ミャンマー西部ラカイン州を中心に暮らしてきたイスラム教徒の少数民族</li>
+<li>2017年、ミャンマー軍による大規模な掃討作戦を受け、70万人を超えるロヒンギャが隣国バングラデシュに避難</li>
+<li>ミャンマー国軍、仏教徒系武装勢力による迫害行為が続き、ロヒンギャの人々は帰還できない状況が続く</li>
+</ul>
+<h3 id="バングラディッシュ">バングラディッシュ</h3>
+<ul>
+<li>ミャンマーと国境を接しており、ロヒンギャ危機を放置すれば国境地域の不安定化に</li>
+<li>コックスバザール周辺に難民キャンプを設置</li>
+</ul>
+</section>
+<section id="国連unhcr協会すべての難民が難民でなくなるその日まで" class="slide level2">
+<h2>国連UNHCR協会「すべての難民が難民でなくなるその日まで」</h2>
+<iframe data-external="1" src="https://www.youtube.com/embed/D-xkhZBqTgI" width="100%" height="100%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</section>
+<section id="bbc-news-japanロヒンギャの難民少女たち-10代で妊娠結婚人身売買性的労働" class="slide level2">
+<h2>BBC News Japan「ロヒンギャの難民少女たち　10代で妊娠結婚、人身売買、性的労働」</h2>
+<iframe data-external="1" src="https://www.youtube.com/embed/B9R1Cop46Aw" width="100%" height="100%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</section>
+<section id="国連unhcr協会ロヒンギャ危機とは世界最大の無国籍民族が直面する現実" class="slide level2">
+<h2>国連UNHCR協会「ロヒンギャ危機とは？：世界最大の無国籍民族が直面する現実」</h2>
+<iframe data-external="1" src="https://www.youtube.com/embed/j6wdIUaq4no" width="100%" height="100%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</section>
+<section id="ロヒンギャ危機見えない出口-ｉｃｊ判決ジェノサイド認定" class="slide level2">
+<h2>ロヒンギャ危機、見えない出口　ＩＣＪ判決、ジェノサイド認定</h2>
+<blockquote>
+<p>ミャンマーの少数派イスラム教徒ロヒンギャの人々に対する国軍による迫害行為について、国際司法裁判所（ＩＣＪ）は１９日、ジェノサイド（集団殺害）だと認める判決を言い渡した。国家によるジェノサイドの責任を初めて認定した歴史的な判断である一方で、ロヒンギャをめぐる状況に改善の兆しは見えない。</p>
+</blockquote>
+<blockquote>
+<p>キャンプに逃げてきたのは１３歳だった２０１７年。ＩＣＪは判決で、この年のロヒンギャに対する国軍の「掃討作戦」で約１万人が殺されたと言及した。</p>
+</blockquote>
+<blockquote>
+<p>多くのロヒンギャが暮らしてきたミャンマー西部のラカイン州では２３年１１月以降、国軍と仏教徒系武装勢力の戦闘が激化している。避難者の国外流出に歯止めがかからず、国連難民高等弁務官事務所（ＵＮＨＣＲ）によると、キャンプの人口は約１２０万人に上る。</p>
+</blockquote>
+<div style="font-size: 0.55em;">
+<p>出典：朝日新聞デジタル 2026年11月21日（<a href="https://digital.asahi.com/articles/DA3S16592584.html?iref=pc_ss_date_article">リンク</a>）</p>
+</div>
+</section>
+<section id="rohingya-refugeehost-community-conflicts-in-bangladesh" class="slide level2">
+<h2>Rohingya refugee–host community conflicts in Bangladesh</h2>
+<blockquote>
+<p>一部の地元住民は、自分の土地に新しい家を建て、それを宿泊施設やレストランとして利用したり、現地NGOや国際NGOに事務所として貸し出したりしている。ウキヤの住民は次のように述べている。「多くのNGOがやって来たため、1部屋あたりの家賃は月2,000（バングラデシュ・タカ）から、今では6,000（バングラデシュ・タカ）に値上がりした。」（<span class="citation" data-cites="HabibMdR:2022a1">Habib （<a href="#/references-1" role="doc-biblioref" onclick="">2022</a>）</span>, 321）。</p>
+</blockquote>
+<blockquote>
+<p>難民の流入は、食料安全保障や物価、地域の雇用、労働賃金、地元企業、そして政府予算にも影響を及ぼしている。労働者やサービス業従事者を含む地元世帯の年収は、30パーセント以上減少した（Ullah et al.&nbsp;2021）。食料への需要が増加し、輸送コストも上昇したため、現地の物価が上昇した。難民たちはキャンプ周辺で大量の救援食料を低価格で販売しており、これにより地元店舗での購入が減少し、店主たちを苛立たせている（<span class="citation" data-cites="HabibMdR:2022a1">Habib （<a href="#/references-1" role="doc-biblioref" onclick="">2022</a>）</span>, 321）。</p>
+</blockquote>
+<blockquote>
+<p>大規模な仮設キャンプのほとんどは、クトゥパロンやバルカリの森林地帯、およびコックス・バザールのその他の地域に設置された。ロヒンギャ難民の大規模な流入とその長期にわたる滞在により、水資源が枯渇し、森林破壊、土地の劣化、環境汚染が引き起こされた。難民の定住のために、3,000ヘクタール以上の森林地域――コックス・バザールの森林面積の約1.7％、全国の森林面積の0.05％に相当する――の植生が除去された。木々は薪として伐採されたり、その他の資源として利用されたりしており、森林資源をめぐる争いが緊張を高めている（<span class="citation" data-cites="HabibMdR:2022a1">Habib （<a href="#/references-1" role="doc-biblioref" onclick="">2022</a>）</span>, 322）。</p>
+</blockquote>
+</section>
+<section id="国境なき医師団5分でわかる地中海-移民救助活動の今" class="slide level2">
+<h2>国境なき医師団「5分でわかる！地中海　移民救助活動の今」</h2>
+<iframe data-external="1" src="https://www.youtube.com/embed/XScWpkwiEOI" width="100%" height="100%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</section>
+<section id="難民問題の原理的諸問題" class="slide level2">
+<h2>難民問題の原理的諸問題</h2>
+<ol type="1">
+<li>地理的に近い国が難民を受け入れることは、どこまで当然なのか</li>
+<li>難民を受け入れた国に対して、国際社会はどのような支援を行うべきなのか</li>
+<li>人道的な理由で受け入れた難民について、受入国はどこまで長期的な保護責任を負うのか</li>
+<li>難民を生み出した国に対して、国際社会はどこまで介入できるのか</li>
+</ol>
+</section>
+<section id="難民問題と主権国家" class="slide level2">
+<h2>難民問題と主権国家</h2>
+<ul>
+<li>国境管理・入出国管理は領域主権国家の管轄事項
+<ul>
+<li>「移動は危機」の時代に作られた「シティズンシップ定住——安全の紐帯」概念（<span class="citation" data-cites="KarataniRek:2016book">柄谷 （<a href="#/references-1" role="doc-biblioref" onclick="">2016</a>）</span>）</li>
+</ul></li>
+<li>主権国家の保護を受けられない難民を、誰が保護するのか</li>
+<li>人道的な観点からは、国境を越えた保護責任が求められる
+<ul>
+<li>しかし、主権国家はまず自国の領域・国民・利益に対する責任を負う</li>
+<li>難民保護と国家の利害との衝突</li>
+<li>「誰が難民なのか」（<span class="citation" data-cites="KawakuboFn:2019r1">川久保 （<a href="#/references-1" role="doc-biblioref" onclick="">2019</a>）</span>, 157）</li>
+</ul></li>
+<li>事例：メルケル首相によるシリア難民の受け入れ
+<ul>
+<li>人道的責任を重視した政治的判断</li>
+<li>国内の反発と政治的対立の激化</li>
+</ul></li>
+</ul>
+</section>
+<section id="寛容の国ドイツ" class="slide level2">
+<h2>「寛容の国」ドイツ</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<blockquote>
+<p>ドイツには15年以降、内戦が激化したシリアの人々ら、母国を離れて国外に避難する難民が流入。当時のメルケル政権は人道的な配慮から、庇護を求めてきた場合、国境で入国を拒否しないように警察当局に指示した。ナチス時代のホロコースト（ユダヤ人大虐殺）の反省などから移民らに寛容な政策を求める国民も少なくない。</p>
+</blockquote>
+<blockquote>
+<p>集会に来ていたトラック運転手のベルナント・レーバーさん（50）は不満を口にした。事故で失った左足は義足だ。「障害者でも懸命に働いて納めた税金が難民に使われるのは納得できない」。州議会選挙ではAfDの得票率は約19%と前回からほぼ倍増した。</p>
+</blockquote>
+<div style="font-size: 0.55em;">
+<ul>
+<li>出典：「「寛容の国」ドイツ、移民・難民政策を転換　極右政党の躍進も背景に」（朝日新聞デジタル、2026年7月9日、<a href="https://digital.asahi.com/articles/ASV715FQSV71ULFA009M.html?iref=pc_extlink">リンク</a>）</li>
+</ul>
+</div>
+</div><div class="column" style="width:50%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://media.vogue.co.jp/photos/61c45b7405d4869cf5c743f9/master/w_1600,c_limit/angela-merkel-GettyImages-487529212.jpg" class="quarto-figure quarto-figure-center" style="width:55.0%"></p>
+</figure>
+</div>
+<div style="font-size: 0.55em;">
+<ul>
+<li>Photo via <a href="https://www.vogue.co.jp/change/article/innovative-senior-angela-merkel">Vogue Japan</a></li>
+</ul>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://api.pr24.pl/thumbnails?url=https%3A%2F%2Fcdn6.polskieradio.pl%2Fcdn%2Ff52a815e-2f6b-4b6a-81c6-8a53a4ed4d3d%2Fimg.jpeg&amp;w=1080&amp;q=75&amp;f=webp&amp;fit=contain&amp;bucket=pr2" class="quarto-figure quarto-figure-center" style="width:60.0%"></p>
+</figure>
+</div>
+<div style="font-size: 0.55em;">
+<ul>
+<li>Photo via <a href="https://polskieradio24.pl/swiat/afd-rosnie-w-sile-przed-wyborami-w-niemczech-rekordowo-zle-notowania-merza">Polskie Radio 24</a></li>
+</ul>
+</div>
+</div></div>
+</section>
+<section id="日本は難民鎖国難民の権利と難民認定制度" class="slide level2">
+<h2>日本は難民鎖国？：難民の権利と難民認定制度</h2>
+<h3 id="日本は難民鎖国なのかandoty2016a1">日本は難民鎖国なのか？（<span class="citation" data-cites="AndoTy:2016a1">安藤 （<a href="#/references-1" role="doc-biblioref" onclick="">2016</a>）</span>）</h3>
+<ul>
+<li>2015年：シリア難民危機とEUの対応
+<ul>
+<li>EU加盟国間で12万人の庇護申請者を移送する計画に合意</li>
+</ul></li>
+<li>日本（2014年）
+<ul>
+<li>難民認定者：11人</li>
+<li>難民申請者：約5,000人（申請者に対する認定者の割合：約0.2%）</li>
+<li>⇒ 日本は難民をほとんど受け入れていないのではないか？</li>
+</ul></li>
+</ul>
+<blockquote>
+<p>出入国在留管理庁によると、２０２４年の日本への難民認定申請者数は１万２３７３人。認定されたのは１９０人で、内訳はアフガニスタン１０２人▽ミャンマー３６人▽イエメン１８人▽パレスチナ８人――など。欧米の国に比べ、難民認定率が低いと指摘されている（「<a href="https://digital.asahi.com/articles/DA3S16239772.html?iref=pc_ss_date_article">難民ではなく隣人として　世界難民の日</a>」（朝日新聞デジタル、2025年6月20日）。</p>
+</blockquote>
+<ul>
+<li>1.53%</li>
+</ul>
+</section>
+<section id="日本は難民鎖国-ジャーナリズムが報じる難民問題" class="slide level2">
+<h2>日本は難民鎖国？ &gt; ジャーナリズムが報じる難民問題</h2>
+<h3 id="受け入れ日本人は厳しい視線">受け入れ、日本人は厳しい視線</h3>
+<blockquote>
+<p>国連難民高等弁務官事務所（ＵＮＨＣＲ）によると、世界には昨年末時点で４２７０万人の難民がいる。イプソスの調査では、難民の受け入れなどについて意見を尋ねた。</p>
+</blockquote>
+<blockquote>
+<p>「自国にくる大半の難民は新しい社会に溶け込むことができる」という問いに対し、各国で「同意する」と答えた回答者の平均割合は４０％。これに対し、日本は１７％にとどまり、２９カ国中最低だった。「難民は自国に良い貢献をする」は各国平均の４０％に対して日本は２０％。ハンガリーに次いで２番目に低かった。（原文改行）また、「裕福な国には難民に財政的支援を提供する道義的責任がある」は各国平均が６２％。日本は４３％と最低だった。過去１年間で難民支援のための寄付やボランティアをしたかの問いは、「何もしていない」が９２％を占め、次点のハンガリーや韓国の８１％を引き離して最も高かった。</p>
+</blockquote>
+<blockquote>
+<p>一方で、「難民は受け入れられず、国境を閉じなければならない」「『難民』として自国に来る外国人の大半は難民ではない」と答えた回答者の割合は日本では各国平均よりも低く、必ずしも難民の受け入れそのものを拒んでいるわけではないこともうかがえる（ロンドン＝藤原学思）。</p>
+</blockquote>
+<div style="font-size: 0.55em;">
+<ul>
+<li>出典：「<a href="https://digital.asahi.com/articles/DA3S16239772.html?iref=pc_ss_date_article">難民ではなく隣人として　世界難民の日</a>」（朝日新聞デジタル、2025年6月20日）</li>
+</ul>
+</div>
+</section>
+<section id="日本は難民鎖国-ジャーナリズムが報じる難民問題-1" class="slide level2">
+<h2>日本は難民鎖国？ &gt; ジャーナリズムが報じる難民問題</h2>
+<blockquote>
+<p>Yucel Mehmet, a Kurdish man who lives near Tokyo, is glad Ukrainians are welcome, “but I can’t help wishing they accepted even just ten Kurdish refugees.” Of some 2,000 Kurds living in Japan, only one has won refugee status.（東京近郊に住むクルド人のユセル・メフメット氏は、ウクライナ人が温かく迎えられていることを喜んでいるが、「それでも、たとえ10人でもクルド人の難民を受け入れてくれたらと願わずにはいられない」と語る。日本に住む約2,000人のクルド人のうち、難民認定を受けたのはたった1人だけだ）(<em>The Economist</em>, 28 Jun 2023, <a href="https://www.economist.com/asia/2023/06/28/japan-is-making-asylum-even-harder-for-refugees">Japan is making asylum even harder for refugees</a>)</p>
+</blockquote>
+<blockquote>
+<p>カトリック教会の助祭でもある長沢さんはつぶやいた。日本で難民申請が認められるのはきわめてまれだ。会の支援を受ける人たちの大半も難民と認められず、在留資格を失っている。そのため、働くことも生活保護を受けることもできず、健康保険もない。〔原文改行〕 昨年度、同会は約300人に計約1500万円を援助した。収入のほとんどは市民からの寄付だ。「見捨てられた人たちに心を砕いている、善意の人たちがまだ日本にこれだけいる」（「<a href="https://digital.asahi.com/articles/ASS6L3QTZS6LPTIL00PM.html?iref=pc_ss_date_article">世界で急増する難民申請者　欧州を悩ますコスト、日本は予算乏しく</a>」（朝日新聞デジタル、2024年6月20日）</p>
+</blockquote>
+</section>
+<section id="voices-from-the-fieldunhcrの現場で活動する日本人職員の声" class="slide level2">
+<h2>Voices from the Field（UNHCRの現場で活動する日本人職員の声）</h2>
+<iframe data-external="1" src="https://www.youtube.com/embed/jPldDimwdYM" width="100%" height="100%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</section>
+<section id="bbc-news-japan-なぜ日本は難民をほとんど受け入れないのか" class="slide level2">
+<h2>BBC News Japan 「なぜ日本は難民をほとんど受け入れないのか」</h2>
+<iframe data-external="1" src="https://www.youtube.com/embed/XFw2R6qpTzc" width="100%" height="100%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</section>
+<section id="日本は難民鎖国-国際法における難民保護" class="slide level2">
+<h2>日本は難民鎖国？ &gt; 国際法における難民保護</h2>
+<h3 id="国際法における難民保護">国際法における難民保護</h3>
+<h4 id="難民条約と難民の定義">難民条約と難民の定義</h4>
+<ul>
+<li>国際社会における難民支援
+<ul>
+<li>「難民の地位に関する条約」（難民条約）1951年採択</li>
+<li>国連難民高等弁務官事務所（UNHCR）
+<ul>
+<li>1950年に設立</li>
+<li>援助対象者：6390万人（2015年末）</li>
+</ul></li>
+</ul></li>
+</ul>
+<h4 id="難民の定義">難民の定義</h4>
+<blockquote>
+<p>1951年1月1日前に生じた事件の結果として、かつ、人種、宗教、国籍若しくは特定の社会的集団の構成員であること又は政治的意見を理由に迫害を受けるおそれがあるという十分に理由のある恐怖を有するために、国籍国の外にいる者であって、その国籍国の保護を受けることができない者又はそのような恐怖を有するためにその国籍国の保護を受けることを望まない者</p>
+</blockquote>
+</section>
+<section id="日本は難民鎖国-国際法における難民保護-1" class="slide level2">
+<h2>日本は難民鎖国？ &gt; 国際法における難民保護</h2>
+<ul>
+<li>「条約難民」（条約に基づく、狭義の難民を指す）
+<ul>
+<li>1967年、冒頭の時間的制約を撤廃</li>
+</ul></li>
+<li>難民条約の定義に該当しない国外避難者
+<ul>
+<li>自然災害や一般的な治安悪化などから逃れた者</li>
+<li>経済的理由によって移住した者</li>
+<li>ただし、戦争や内戦から逃れた者であっても、条約上の要件を満たせば難民に該当する</li>
+<li><strong>UNHCRは、現在、条約難民だけでなく、流民、経済難民へと援助拡大している</strong></li>
+</ul></li>
+</ul>
+</section>
+<section id="日本は難民鎖国-国際法における難民保護-2" class="slide level2">
+<h2>日本は難民鎖国？ &gt; 国際法における難民保護</h2>
+<h3 id="難民に対する保護">難民に対する保護</h3>
+<ul>
+<li>難民条約締結国の義務
+<ul>
+<li><strong>難民条約、難民の受け入れを締結国に義務づけず</strong>
+<ul>
+<li>国家の出入国管理は、<strong>各国の領域主権</strong></li>
+</ul></li>
+<li>ノン・ルフールマン原則（難民条約33条）</li>
+<li>迫害のおそれのある国への追放・送還を禁止</li>
+<li>難民認定の有無や入国の合法性だけで保護の対象を判断できない</li>
+</ul></li>
+</ul>
+</section>
+<section id="日本は難民鎖国-日本の難民受け入れ体制" class="slide level2">
+<h2>日本は難民鎖国？ &gt; 日本の難民受け入れ体制</h2>
+<h3 id="日本の難民受け入れ体制認定の厳しさをどう説明するか">日本の難民受け入れ体制：認定の厳しさをどう説明するか</h3>
+<h4 id="経緯">経緯</h4>
+<ul>
+<li>難民条約・議定書に加入（1981年）</li>
+<li>難民条約・議定書が発効（1982年）</li>
+<li>出入国管理及び難民認定法（入管法）を改正し（1981年）、難民認定制度を盛り込む（1982年に施行）</li>
+<li>出入国在留管理庁設置（2019年）</li>
+<li>入管法 2023年改正、2024年施行</li>
+</ul>
+</section>
+<section id="日本は難民鎖国-日本の難民受け入れ体制-1" class="slide level2">
+<h2>日本は難民鎖国？ &gt; 日本の難民受け入れ体制</h2>
+<h3 id="制度と運用">制度と運用</h3>
+<ul>
+<li>地方出入国在留管理局などへの難民認定申請（2019年以前は法務省入国管理局が所管）
+<ul>
+<li>適法な入国・滞在かどうかにかかわらず、難民認定申請は可能
+<ul>
+<li>2023年の改正以前：難民認定申請中は原則として送還が停止され、再申請によって送還を回避可能</li>
+<li>2023年の改正以後：3回目以降の申請については、難民と認定すべき相当の理由を示す資料が提出されない場合、送還停止効及ばず</li>
+</ul></li>
+</ul></li>
+<li>法務大臣による認定
+<ul>
+<li>「事実の当てはめ行為」（後述）
+<ul>
+<li>申請者の事情や迫害のおそれなどについて事実を認定</li>
+<li>その事実が難民条約に規定された難民の要件を満たすかを判断</li>
+</ul></li>
+<li>難民認定者：難民条約に基づく保護を受ける（在留上の措置や各種権利）</li>
+<li>難民非認定者：7日以内に審査請求可能
+<ul>
+<li>審査請求が棄却された場合、行政訴訟による司法審査が可能</li>
+</ul></li>
+</ul></li>
+</ul>
+</section>
+<section id="司法が覆した難民不認定25年は6件" class="slide level2">
+<h2>司法が覆した難民不認定、25年は6件</h2>
+<blockquote>
+<p>日本で暮らす外国人の難民申請を退けた国の判断を司法が覆すケースが相次ぐ。支援団体によると昨年1年間で少なくとも6件あった。このうちの1件は、難民として保護すべきだったにもかかわらず、現行制度では強制送還の対象となる人が原告だった。</p>
+</blockquote>
+<blockquote>
+<p>この男性の難民申請を退けた国の処分の妥当性が争われた訴訟で、東京地裁は2025年6月に処分を取り消し、難民と認めるよう命じる判決を言い渡した。東京高裁も今年4月、この判断を支持した。</p>
+</blockquote>
+<blockquote>
+<p>男性は12年2月に来日。すぐに難民申請したが退けられ、2回目の申請も却下された。その間、同様に国外へ逃げた仲間たちはアメリカやイギリスで難民と認められていたという。</p>
+</blockquote>
+<blockquote>
+<p>救いを求めて裁判を起こすと、司法は国の判断を覆した。国はカメルーンから逃れてきた理由に関する男性の説明に信用性はないなどとして難民には当たらないとしたが、一審も二審も信用性があると認定。帰国すれば迫害される恐れがあり、入管法上の難民に該当すると結論づけた。</p>
+</blockquote>
+<div style="font-size: 0.55em;">
+<ul>
+<li>出典：朝日新聞デジタル 2026年7月11日<a href="https://digital.asahi.com/articles/ASV7324RBV73UTIL01WM.html?msockid=1d20cb2667f16def3557d30a661a6c5d">リンク</a></li>
+</ul>
+</div>
+</section>
+<section id="司法が覆した難民不認定25年は6件-1" class="slide level2">
+<h2>司法が覆した難民不認定、25年は6件</h2>
+<div class="callout callout-important callout-style-simple">
+<div class="callout-body">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-content">
+<p>「救いを求めて裁判を起こすと、司法は国の判断を覆した」など表現は、あたかも日本という国家全体が一つの意思として、難民の受け入れを拒否したかのような印象を与えうる。しかし、実際には行政機関による個別の行政処分であって、記事が伝える通り、その判断に異議があれば、司法による審査を求めることが可能。</p>
+</div>
+</div>
+</div>
+</section>
+<section id="日本は難民鎖国-日本の難民受け入れ体制-2" class="slide level2">
+<h2>日本は難民鎖国？ &gt; 日本の難民受け入れ体制</h2>
+<ol type="1">
+<li>迫害の定義</li>
+</ol>
+<ul>
+<li>日本：生命・身体の自由に対する侵害・抑圧を重視する判断枠組み</li>
+</ul>
+<blockquote>
+<p>通常人において受忍し得ない苦痛をもたらす攻撃ないし圧迫であって、生命又は身体の自由の侵害又は抑圧</p>
+</blockquote>
+<ul>
+<li>UNHCR：その他の基本的人権に対する重大な侵害も含め、個別の事情を総合的に判断</li>
+</ul>
+<ol start="2" type="1">
+<li>灰色の利益論</li>
+</ol>
+<ul>
+<li>申請者の供述に一定の信憑性が認められる場合には、証拠が不十分であることだけを理由に不認定としない
+<ul>
+<li>日本はこの原則を受け入れず、<span class="hl-y">証拠が不十分であることを理由に不認定</span>とする傾向が強い</li>
+</ul></li>
+</ul>
+</section>
+<section id="日本は難民鎖国-日本の難民受け入れ体制-3" class="slide level2">
+<h2>日本は難民鎖国？ &gt; 日本の難民受け入れ体制</h2>
+<ol start="3" type="1">
+<li>難民認定申請者の出身国・申請理由の違い
+<ul>
+<li>欧州諸国：シリア；アルバニア；コソボ；アフガニスタン；イラク（2015年、ドイツの事例）</li>
+<li>日本：ネパール；インドネシア；トルコ；ミャンマー；ベトナム
+<ul>
+<li>ビザ緩和（観光ビザによる入国＝正規滞在）と、6ヶ月経過後は就労可能＝偽装申請</li>
+<li>シリア紛争を理由とする申請は、すべて難民と認める</li>
+</ul></li>
+</ul></li>
+</ol>
+</section>
+<section id="まとめ問題の異なる位相" class="slide level2">
+<h2>まとめ：問題の異なる位相</h2>
+<ol type="1">
+<li>難民を受け入れる義務があるのか
+<ul>
+<li>国家の主権と国際法の問題</li>
+</ul></li>
+<li>難民として認定すべき人を、適切に認定しているのか
+<ul>
+<li>難民認定制度の適正さの問題</li>
+</ul></li>
+<li>難民を受け入れるべきなのか
+<ul>
+<li>人道的責任や国際社会の連帯という規範的な問題</li>
+</ul></li>
+</ol>
+</section></section>
+<section>
+<section id="次回の授業と宿題" class="title-slide slide level1 center" data-transition="slide" data-transition-speed="slow" data-roadmap="宿題">
+<h1>Ⅴ. 次回の授業と宿題</h1>
+
+</section>
+<section id="次回の授業と宿題-1" class="slide level2" data-transition="slide" data-transition-speed="slow">
+<h2>次回の授業と宿題</h2>
+<h3 id="次回">次回</h3>
+<ul>
+<li>国際政治学（2）：グローバルイシュー②公衆衛生③主権と自治
+<ul>
+<li>2027年1月6日（水）の配信を予定</li>
+</ul></li>
+</ul>
+<h3 id="宿題">宿題</h3>
+<ol type="1">
+<li>授業の感想
+<ul>
+<li>回答先： <a href="https://forms.gle/HNQykiqpEzEsiep77">Google Form</a></li>
+<li>締め切り：2027年1月5日（火）23時59分</li>
+</ul></li>
+<li>リーディング・アサインメント
+<ul>
+<li>回答先：<a href="https://forms.gle/t288yjNGxR21qse76">Google Form</a></li>
+<li>締め切り：2027年1月5日（火）23時59分</li>
+</ul></li>
+</ol>
+</section>
+<section id="年末のご挨拶" class="slide level2" data-background-image="img/CloudSeaSunset.jpg" data-background-size="cover" data-background-opacity="0.85">
+<h2>年末のご挨拶</h2>
+<div style="display: flex; flex-direction: column; justify-content: center; align-items: center; height: 50vh; font-size: 1.8em; text-align: center; color: #FFF; font-weight: 700;">
+<p>みなさま、よい年末年始をお過ごしくださいませ</p>
+</div>
+</section></section>
+<section>
+<section id="references" class="title-slide slide level1 center">
+<h1>References</h1>
+
+</section>
+<section id="references-1" class="slide level2 smaller scrollable">
+<h2>References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-HabibMdR:2022a1" class="csl-entry" role="listitem">
+<div class="csl-block">Habib, M. R. (2022). Rohingya refugee–host community conflicts in Bangladesh: issues and insights from the <span>“field.”</span> <em>Development in Practice</em>, <em>33</em>(3), 317–327. <a href="https://doi.org/10.1080/09614524.2022.2090516">https://doi.org/10.1080/09614524.2022.2090516</a></div>
+</div>
+<div id="ref-AndoTy:2016a1" class="csl-entry" role="listitem">
+<div class="csl-block">安藤 貴世（2016）．日本は難民鎖国？：難民の権利と難民認定制度　森川幸一・森肇志・岩月直樹・藤澤巌・北村朋史（編）国際法で世界がわかる：ニュースを読み解く32講（pp. 137–145）　岩波書店</div>
+</div>
+<div id="ref-EndoK_ed:2008preface1" class="csl-entry" role="listitem">
+<div class="csl-block">遠藤 乾（2008）．はじめに　遠藤 乾（編）グローバル・ガバナンスの最前線：現在と過去のあいだ　東信堂</div>
+</div>
+<div id="ref-KarataniRek:2016book" class="csl-entry" role="listitem">
+<div class="csl-block">柄谷 利恵子（2016）．移動と生存：国境を越える人々の政治学　岩波書店</div>
+</div>
+<div id="ref-KawakuboFn:2019r1" class="csl-entry" role="listitem">
+<div class="csl-block">川久保 文紀（2019）．書評論文 グローバル時代の人の移動 : 移民と難民の揺らぐ境界　国際政治，196, 155–164. <a href="https://ci.nii.ac.jp/naid/40021945599/">https://ci.nii.ac.jp/naid/40021945599/</a></div>
+</div>
+<div id="ref-MamiyaYs_etal:2022text" class="csl-entry" role="listitem">
+<div class="csl-block">間宮 陽介ら30名（2022）．公共　東京書籍</div>
+</div>
+</div>
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-pointer/pointer.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-confetti/confetti.js"></script>
+  <script src="../../site_libs/revealjs/plugin/multimodal/multimodal.js"></script>
+  <script src="../../site_libs/revealjs/plugin/verticator/verticator.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-chat-bubbles/chat-bubbles.js"></script>
+  <script src="../../site_libs/revealjs/plugin/reveal-spotlight/spotlight.js"></script>
+  <script src="../../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="../../site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu","width":"wide","numbers":true},
+'pointer': {"key":"p","color":"red","pointerSize":16,"alwaysVisible":false},
+'confetti': {"particleCount":50,"angle":90,"spread":45,"startVelocity":45,"decay":0.9,"gravity":1,"drift":0,"ticks":200,"colors":null,"shapes":null,"scalar":1,"zIndex":100,"disableForReducedMotion":false},
+'verticator': {"themetag":"h1","color":"#C62828","inversecolor":"","skipuncounted":false,"clickable":true,"position":"auto","offset":"3vmin","autogenerate":true,"tooltip":false,"scale":1,"debug":true},
+'spotlight': {"size":60,"lockPointerInsideCanvas":false,"toggleSpotlightOnMouseDown":false,"spotlightOnKeyPressAndHold":73,"spotlightCursor":"none","presentingCursor":"none","initialPresentationMode":true,"disablingUserSelect":true,"fadeInAndOut":100,"useAsPointer":false,"pointerColor":"red"},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'h.v',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'default',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'none',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealPointer, RevealConfetti, Multimodal, Verticator, RevealChatBubbles, RevealSpotlight, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    
+    <script>
+      // htmlwidgets need to know to resize themselves when slides are shown/hidden.
+      // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
+      // slide changes (different for each slide format).
+      (function () {
+        // dispatch for htmlwidgets
+        function fireSlideEnter() {
+          const event = window.document.createEvent("Event");
+          event.initEvent("slideenter", true, true);
+          window.document.dispatchEvent(event);
+        }
+
+        function fireSlideChanged(previousSlide, currentSlide) {
+          fireSlideEnter();
+
+          // dispatch for shiny
+          if (window.jQuery) {
+            if (previousSlide) {
+              window.jQuery(previousSlide).trigger("hidden");
+            }
+            if (currentSlide) {
+              window.jQuery(currentSlide).trigger("shown");
+            }
+          }
+        }
+
+        // hookup for slidy
+        if (window.w3c_slidy) {
+          window.w3c_slidy.add_observer(function (slide_num) {
+            // slide_num starts at position 1
+            fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
+          });
+        }
+
+      })();
+    </script>
+
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp("https:\/\/kariyach\.github\.io\/");
+          const newWindowLabel = "(opens in a new tab)";
+          const newWindowNoteId = "quarto-ext-newwindow-label";
+          // Links reference one hidden label through aria-describedby, so the
+          // announcement never changes their accessible name.
+          var describeNewWindow = (link) => {
+            if (!window.document.getElementById(newWindowNoteId)) {
+              var newWindowNote = window.document.createElement("span");
+              newWindowNote.id = newWindowNoteId;
+              newWindowNote.hidden = true;
+              newWindowNote.textContent = newWindowLabel;
+              window.document.body.appendChild(newWindowNote);
+            }
+            var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+            if (!describedBy.includes(newWindowNoteId)) {
+              describedBy.push(newWindowNoteId);
+              link.setAttribute("aria-describedby", describedBy.join(" "));
+            }
+          }
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+                // target, if specified
+                link.setAttribute("target", "_blank");
+                if (link.getAttribute("rel") === null) {
+                  link.setAttribute("rel", "noopener");
+                }
+                describeNewWindow(link);
+              if (!link.classList.contains('no-external-icon')) {
+                // default icon
+                link.classList.add("external");
+              }
+            }
+          }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
